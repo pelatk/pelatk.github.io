@@ -1,0 +1,4 @@
+User-Agent: *
+Disallow: 
+
+Sitemap: https://pelatk.github.io/XAl/sitemap.txt
